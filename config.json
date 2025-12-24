@@ -1,0 +1,25 @@
+{
+  "input_file": "docs/Общий каталог WALTER 2017.pdf",
+  "output_dir": "output",
+  "page_ranges": [
+    "B6-B18",
+    "B23-B26",
+    "B27",
+    "B34-B42",
+    "B54-B59",
+    "B79-B83",
+    "B94-B96",
+    "B98-B100",
+    "B123",
+    "B130-B135",
+    "B145-B151",
+    "B154-B168",
+    "B412-B418",
+    "B424-B427",
+    "B428-B429",
+    "B431"
+  ],
+  "cache_file": ".page_mapping_cache.json",
+  "bottom_search_region": 0.1
+}
+
